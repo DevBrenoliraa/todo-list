@@ -21,6 +21,6 @@ app.use((req, res) => {
     });
 });
 
-app.use(errorHendler)
+app.use(errorHendler);
 
-export default app
+export default app;

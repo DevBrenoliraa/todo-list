@@ -3,5 +3,5 @@ import app from "./app.js";
 const PORT = 3333
 
 app.listen( PORT, (() => {
-    console.log(`Server on at http://localhost:${port}`);
+    console.log(`Server on at http://localhost:${PORT}`);
 }));
